@@ -4,7 +4,7 @@ cask "tidymac" do
 
   url "https://toolsforabetterworld.com/tidymac/downloads/TidyMac-#{version}.dmg"
   name "TidyMac"
-  desc "Native SwiftUI Mac storage forensics, creative studio care, and system cleaner"
+  desc "Native SwiftUI storage forensics, creative studio care, and system cleaner"
   homepage "https://toolsforabetterworld.com/tidymac/"
 
   livecheck do
@@ -15,7 +15,7 @@ cask "tidymac" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "TidyMac.app"
 
