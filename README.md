@@ -2,7 +2,7 @@
 
 Official [Homebrew](https://brew.sh) tap for native SwiftUI macOS utilities by [ToolsForABetterWorld](https://toolsforabetterworld.com/tidymac/).
 
-## Install TidyMac (`v0.86`)
+## Install TidyMac (`v0.87`)
 
 ```bash
 brew install --cask aurelian83/tap/tidymac
@@ -14,7 +14,7 @@ brew install --cask aurelian83/tap/tidymac
 - **Core System Toolkit & Crash-Safe Undo:** Smart Scan, Disk Visualizer treemap, Complete App Uninstaller (`~/Library` leftovers), Homebrew Cask Updater GUI, RAM Guard, and write-ahead journaled Undo Staging with per-item restore.
 - **30-Day Full Trial & Community Draw:** Every feature unlocked for 30 days (no credit card required), plus an in-app **Community License Draw** (`10 × 1-Year Pro` licenses) and verified Bug Bounty rewards.
 
-### v0.86 safety and recovery update
+### v0.87 safety and recovery update
 
 Recovery remains accessible after trial expiry. Staging reconciles manifests with on-disk files, quarantines uncertain remnants, and supports restoring to a chosen folder. Duplicate cleanup verifies its keeper; creative packages and plugins have inspect-only guardrails. Storage Forensics reports incomplete coverage, and the self-updater verifies the final copied app signature before swapping.
 
