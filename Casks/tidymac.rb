@@ -1,6 +1,6 @@
 cask "tidymac" do
-  version "0.86"
-  sha256 "0b8db76bd31dabefd6529ce2d0b715268aea270aafadf3b3c4a266eb8a734a29"
+  version "0.87"
+  sha256 "6aa758d6b8fd237842e946eeada0b926704b58771b256ef0a3d6b4bc6de56120"
 
   url "https://toolsforabetterworld.com/tidymac/downloads/TidyMac-#{version}.dmg"
   name "TidyMac"
